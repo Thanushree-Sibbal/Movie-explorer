@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="moviesection">
+
+        <!-- PAGE TITLE -->
+        <h1 class="pagetitle">🎬 Movie Explorer</h1>
+        <p class="tagline">Search and explore movies like Netflix</p>
+
+        <!-- SEARCH BAR -->
+        <div class="searchmovie">
+            <input type="text" id="searchhere" placeholder="Search for a movie...">
+            <button id="searchbtn">Search</button>
+        </div>
+
+        <p id="msg"></p>
+
+        <!-- MOVIE RESULTS -->
+        <div class="moviedetails" id="moviedetails"></div>
+
+    </section>
+
+    <!-- MOVIE MODAL -->
+    <div class="modal" id="movieModal">
+        <div class="modal-content">
+            <span class="close" id="closeModal">&times;</span>
+
+            <div class="modal-body">
+                <img id="modalPoster">
+                <div class="modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <p id="modalMeta"></p>
+                    <p id="modalPlot"></p>
+                    <p><strong>Cast:</strong> <span id="modalCast"></span></p>
+                    <p><strong>Genre:</strong> <span id="modalGenre"></span></p>
+                    <p><strong>IMDb:</strong> ⭐ <span id="modalRating"></span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
